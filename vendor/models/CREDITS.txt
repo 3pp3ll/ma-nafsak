@@ -1,0 +1,2 @@
+Car and nature models: Kenney (kenney.nl) and Quaternius, CC0 1.0 public domain, via @netforge/asset-library-files.
+3D engine: three.js r149 (MIT), see ../three.LICENSE.txt
