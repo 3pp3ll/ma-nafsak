@@ -684,6 +684,15 @@ button.row{width:100%;text-align:start;cursor:pointer}
 .road3 canvas{width:100%;height:100%}
 </style>
 
+<!-- إيقاف مؤقت: التطبيق متوقف للعامة. صاحب التطبيق يفتحه بإضافة ?dev لآخر الرابط (يتذكره الجهاز، و?nodev يرجع الإيقاف). احذف هذا الجزء لإرجاع التطبيق. -->
+<div id="mnPause" style="position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(160deg,#0F0C29,#302B63 60%,#24243E);color:#fff;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;text-align:center" dir="rtl">
+  <div style="max-width:340px">
+    <img src="logo.png" alt="" style="width:96px;height:96px;border-radius:24px;margin-bottom:18px">
+    <h1 style="font-size:1.5rem;margin:0 0 10px">مع نفسك متوقف مؤقتاً</h1>
+    <p style="opacity:.85;line-height:1.8;margin:0">نشتغل على تحديثات، ونرجع قريب إن شاء الله.<br>شكراً لصبرك 🌙</p>
+  </div>
+</div>
+<script>(function(){try{var q=location.search;if(/[?&]dev\b/.test(q))localStorage.setItem('mn-dev','1');if(/[?&]nodev\b/.test(q))localStorage.removeItem('mn-dev');if(localStorage.getItem('mn-dev')==='1'){var e=document.getElementById('mnPause');e.parentNode.removeChild(e);}}catch(x){}})();</script>
 <div class="app" id="app" dir="rtl" lang="ar">
   <header class="top gut">
     <div class="who"><img class="brandmark" src="mark.png" alt="مع نفسك"><div><small id="greet">مساء الخير</small><strong id="hName">عبدالله</strong></div></div>
